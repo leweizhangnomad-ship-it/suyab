@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "purpose": "isolated-study",
+  "items": [
+    {
+      "file": "traveller.glb",
+      "key": "CHR-0002@0.5.0",
+      "sha256": "1888ca8cfedd73ec8a47ef37a99ec8a5e5796a5e5053f4c97e45a4a948dfbf57",
+      "tier": "core"
+    },
+    {
+      "file": "keeper.glb",
+      "key": "CHR-0004@0.5.1",
+      "sha256": "4cb68d2a56f7fc74b08a1135137c566096afee313e66743501bca19904918a66",
+      "tier": "core"
+    },
+    {
+      "file": "apparition.glb",
+      "key": "CHR-0005@0.3.0",
+      "sha256": "e6f49f24e49d8b7c2fc00c5028a2c0f2944ca3b50d3c2ba45d55a4f394cf61aa",
+      "tier": "core"
+    },
+    {
+      "file": "court.glb",
+      "key": "ENV-0008@0.3.0",
+      "sha256": "69dc09ea9b42b4d4ebd4f534666a6ccdcf10098cc484c2158e3215536164132c",
+      "tier": "core"
+    },
+    {
+      "file": "station.glb",
+      "key": "ENV-0009@0.3.0",
+      "sha256": "70438f8afe2854f56b5ccadbe9dfb64356ca872fafc642cdee72379ca685a772",
+      "tier": "core"
+    },
+    {
+      "file": "alley.glb",
+      "key": "ENV-0010@0.3.0",
+      "sha256": "9b8dbf3e1213dc0114ea98abd7af2e274d1f42079456ba31867225ef5f5b528b",
+      "tier": "core"
+    },
+    {
+      "file": "town.glb",
+      "key": "ENV-0011@0.3.0",
+      "sha256": "d270be9efb999c8721a462327a5b9d4ae23142f67502cf1983c64e117f735155",
+      "tier": "core"
+    },
+    {
+      "file": "district.glb",
+      "key": "ENV-0012@0.3.0",
+      "sha256": "18e9a2ae923b352ac8c9a05495f1ad24012af7ea342521a5c62b4cddb2fb8abe",
+      "tier": "core"
+    },
+    {
+      "file": "plateau.glb",
+      "key": "ENV-0013@0.3.0",
+      "sha256": "4bb7c80993c3b304ed17c013309a96d0ea6c37a03a48e640673d8a12aef43082",
+      "tier": "core"
+    },
+    {
+      "file": "vine.glb",
+      "key": "ENV-0014@0.3.0",
+      "sha256": "4812519f4cbcd813248a9817feb899ad04c99112a2dd919194d412f6b77456c6",
+      "tier": "support"
+    },
+    {
+      "file": "cargo.glb",
+      "key": "ENV-0015@0.3.0",
+      "sha256": "d03daaea5b09377738bea4f1c500eea1d8f5457df6210a6f032808ebb0cf05d4",
+      "tier": "support"
+    },
+    {
+      "file": "lime.png",
+      "key": "MAT-0007@0.3.0",
+      "sha256": "f058e87343f2f482878cd172a605d6f7b23fa5accf6236b02da37e3c93d6a4fa",
+      "tier": "support"
+    },
+    {
+      "file": "grain.png",
+      "key": "MAT-0003@0.2.0",
+      "sha256": "cc37173e648167a99e82e517b0a1e8ee14cd8f0ddb62f630775120e9946f3cdd",
+      "tier": "support"
+    },
+    {
+      "file": "tianshan.png",
+      "key": "MAT-0004@0.2.0",
+      "sha256": "e7ee45a1f1a27a15cdddb05aea03e9689ef8a61a075866fae814082abc44a822",
+      "tier": "core"
+    },
+    {
+      "file": "beacon.glb",
+      "key": "ENV-0016@0.5.0",
+      "sha256": "b3ea714a6b69ace4b07795ce494ac01ab27304e7902712d976d030d57627d6f4",
+      "tier": "core"
+    },
+    {
+      "file": "bazaar.glb",
+      "key": "ENV-0017@0.5.0",
+      "sha256": "1358565aba3819565276daea7106ef3ecd39db49ea6e46a487e3a5ba855d3ef0",
+      "tier": "core"
+    },
+    {
+      "file": "chimes.glb",
+      "key": "ENV-0018@0.5.0",
+      "sha256": "715f78f3a500da56d1bd44a242002068f073a4d4264253092f9fa2222aa3cd19",
+      "tier": "support"
+    },
+    {
+      "file": "wind.wav",
+      "key": "SND-0002@0.5.0",
+      "sha256": "1d7edecdd72255f9d671dc010d2f3cad31f0229be52991877b75bdbf470079a0",
+      "tier": "support"
+    },
+    {
+      "file": "crossing.wav",
+      "key": "SND-0003@0.6.0",
+      "sha256": "b96bda11324456c261d988c5c610123ee993c0d6ebde9358f01c7914788fb5a6",
+      "tier": "core"
+    },
+    {
+      "file": "drums.wav",
+      "key": "SND-0004@0.6.0",
+      "sha256": "fcf1099db2b13a0513ccb435555d60dd37448ccb951949a280f556158406c464",
+      "tier": "core"
+    },
+    {
+      "file": "step.wav",
+      "key": "SND-0005@0.5.0",
+      "sha256": "41ea06fd8d296f724c63b9fb4e5ea4fa25fd28a93a3fd58f2a0b093608e76898",
+      "tier": "support"
+    },
+    {
+      "file": "grit.wav",
+      "key": "SND-0006@0.5.0",
+      "sha256": "d71b970c92de902187d94f334163480f8f26ca7c7b7df53db891884e9912f0cb",
+      "tier": "support"
+    },
+    {
+      "file": "tread.wav",
+      "key": "SND-0007@0.5.0",
+      "sha256": "430314e17a57378c4301cf8881669f0a827d9d2444bcb056c257445a982e871e",
+      "tier": "support"
+    },
+    {
+      "file": "pass.wav",
+      "key": "SND-0008@0.5.0",
+      "sha256": "7f9d6da356868d044f3d9b5a9d15e46b42048aa50f2ee7e4d97764b965ae14e4",
+      "tier": "support"
+    },
+    {
+      "file": "roll.wav",
+      "key": "SND-0009@0.5.0",
+      "sha256": "8c4bea1ae61c693db6bd63b6bab3bf90748d12dc6f56dee0898edcaafcb68c98",
+      "tier": "support"
+    },
+    {
+      "file": "hit.wav",
+      "key": "SND-0010@0.5.0",
+      "sha256": "ebd4f908b4efef38aeb3a107bb0f2f133b1b3ec64d7796ebe5992ee81d690554",
+      "tier": "support"
+    },
+    {
+      "file": "hook.wav",
+      "key": "SND-0011@0.5.0",
+      "sha256": "3c4825c8731b73c3a47bb6b25666ae6b52c3c1a1bea01311501a46ec2f4a76e3",
+      "tier": "support"
+    },
+    {
+      "file": "weight.wav",
+      "key": "SND-0012@0.5.0",
+      "sha256": "c49f087d1c7c14790a7cf95bc0a03247037b608639ac63269576a6ba13e90bc6",
+      "tier": "support"
+    },
+    {
+      "file": "hurt.wav",
+      "key": "SND-0013@0.5.0",
+      "sha256": "7952748a99a82ac574e8409d1b480bc6948ec993ebf4467d2da027f591b50293",
+      "tier": "support"
+    },
+    {
+      "file": "stone.wav",
+      "key": "SND-0014@0.5.0",
+      "sha256": "6202a1572a6dffb9297aee2266ca14e9b71246b5c253edd2e580afc44cbfa2d9",
+      "tier": "support"
+    },
+    {
+      "file": "sweep.wav",
+      "key": "SND-0015@0.5.0",
+      "sha256": "2d8b517ad859a42e670725eb8945dcf66662e2a39a6eef32f791ffa3d9ef4a7d",
+      "tier": "support"
+    },
+    {
+      "file": "clear.wav",
+      "key": "SND-0016@0.5.0",
+      "sha256": "e677e94255391af21e8facbd88f5df402cff5f84d815f5e6f5b42557c08d312d",
+      "tier": "support"
+    },
+    {
+      "file": "seal.wav",
+      "key": "SND-0017@0.5.0",
+      "sha256": "feee97e48e802abee735b8be3eec008af1031468063f16f6b2aa4929a9604273",
+      "tier": "core"
+    },
+    {
+      "file": "pair.wav",
+      "key": "SND-0018@0.5.0",
+      "sha256": "74d4f929914a73e30123f2708bdd5faf5d4cda35c561f28be234b8b140d1c993",
+      "tier": "core"
+    },
+    {
+      "file": "charge.wav",
+      "key": "SND-0019@0.5.0",
+      "sha256": "11338687765e8f6fd56d07759b4b54347c78bb42c01c7260a786671982d73f10",
+      "tier": "core"
+    },
+    {
+      "file": "gale.wav",
+      "key": "SND-0020@0.5.0",
+      "sha256": "3eb042f7742cad9cb43a89b6e3345f96c804a6860e97076a49c090d14c0731a3",
+      "tier": "core"
+    },
+    {
+      "file": "signal.wav",
+      "key": "SND-0021@0.5.0",
+      "sha256": "168ba27d5306a5a035321ec6b9cc6387d9eefe8c7dae18c77d356026d86182a1",
+      "tier": "support"
+    },
+    {
+      "file": "win.wav",
+      "key": "SND-0022@0.5.0",
+      "sha256": "7bb1a36dfbf87d77e06b45fd7788c9e48e7bcb863085e2eb9af119db98032e7b",
+      "tier": "support"
+    },
+    {
+      "file": "lost.wav",
+      "key": "SND-0023@0.5.0",
+      "sha256": "91472f91c8b1e6c08cbac3f22bd536755257881c3e95138078d527cf4351c963",
+      "tier": "support"
+    },
+    {
+      "file": "inscription.png",
+      "key": "GUI-0002@0.5.0",
+      "sha256": "c4132c8a749369a727ab5f7394ae567f66fa41026fd306728cf15296d8e33183",
+      "tier": "core"
+    },
+    {
+      "file": "rosette.png",
+      "key": "GUI-0003@0.5.0",
+      "sha256": "5138c66a0f1d2501b77fc4702e8bab1533c8c67085719d54d218664813ca5433",
+      "tier": "support"
+    }
+  ]
+}

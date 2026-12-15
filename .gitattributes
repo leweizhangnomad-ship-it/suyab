@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.glb binary -filter
+*.png binary -filter
+*.wav binary -filter
+*.jpg binary -filter
+*.svg text eol=lf

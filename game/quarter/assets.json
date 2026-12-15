@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "purpose": "isolated-study",
+  "items": [
+    {
+      "file": "site.png",
+      "key": "MAT-0008@1.2.0",
+      "sha256": "10c012e5500c331255c48728d29f4e29bda1b88735d01adff06838d1390f6d47",
+      "tier": "support"
+    },
+    {
+      "file": "oldtown.glb",
+      "key": "ENV-0019@1.2.0",
+      "sha256": "03b476057a8849d0d7955104667c906ee058eb9f9d1951aabf6605a407ee411f",
+      "tier": "core"
+    },
+    {
+      "file": "newtown.glb",
+      "key": "ENV-0020@1.2.0",
+      "sha256": "b50f7ab84148d45c0c70d3e74715bb209f2ab62d6d46da3278e8c224abcb456e",
+      "tier": "core"
+    },
+    {
+      "file": "fold.glb",
+      "key": "ENV-0021@1.2.0",
+      "sha256": "5452a110a1c61af0bd72b3b4152d19f1513eaa133032f07f4ca65df791140b9f",
+      "tier": "core"
+    },
+    {
+      "file": "marketcloth.glb",
+      "key": "ENV-0022@1.4.0",
+      "sha256": "9d729236aac3b852eab1b6f93cbccefb226605dff57a5ee6e30fe3c4d1c9520c",
+      "tier": "support"
+    },
+    {
+      "file": "paths.glb",
+      "key": "ENV-0023@1.2.0",
+      "sha256": "bf4a620e0dc8bea744181dcf04e3360aab4570de0cd50d3e072db52e4a1bb7ec",
+      "tier": "core"
+    },
+    {
+      "file": "hills.glb",
+      "key": "ENV-0024@1.4.0",
+      "sha256": "bfcfb7b57ce057b7a10a495b1fa4f5270ca8b5047506983e3e4a4c00d2e339d4",
+      "tier": "support"
+    },
+    {
+      "file": "horizon.glb",
+      "key": "ENV-0025@1.4.0",
+      "sha256": "ff962ecc76c6cb399337fe5d3e7184de010bb709c96c1bcca8f1e06f47717e77",
+      "tier": "support"
+    },
+    {
+      "file": "dayun.glb",
+      "key": "ENV-0026@1.2.0",
+      "sha256": "cee225ca2d3fd5e2ab20c53aacec50c5f6fbdf371f640ec4a995caa12ef4989e",
+      "tier": "core"
+    },
+    {
+      "file": "votive.glb",
+      "key": "ENV-0027@1.2.0",
+      "sha256": "285923d9b077116614939ef613e7244dc73e245ccf689aef1a77fa77fe7af8e7",
+      "tier": "core"
+    },
+    {
+      "file": "compound.glb",
+      "key": "ENV-0028@1.2.0",
+      "sha256": "04ac86b49aa0bb79e62d01aa48efa02d7e14b25480ecf0c51bbf4a263d04d7c2",
+      "tier": "core"
+    },
+    {
+      "file": "inn.glb",
+      "key": "ENV-0029@1.2.0",
+      "sha256": "905d36c960cf2584dc4211b7b79c7a71e51f9cc023cace6499448c3010c79674",
+      "tier": "core"
+    },
+    {
+      "file": "office.glb",
+      "key": "ENV-0030@1.2.0",
+      "sha256": "d960a27c4807eeeeda265350414e0667be086135119dd44517fb23af5ffe3e7b",
+      "tier": "core"
+    },
+    {
+      "file": "food.glb",
+      "key": "ENV-0031@1.4.0",
+      "sha256": "ada338cc0a25545ac639af771f434d0b2ec6beb31c07b9160aba2471d550e49f",
+      "tier": "core"
+    },
+    {
+      "file": "copper.glb",
+      "key": "ENV-0032@1.2.0",
+      "sha256": "4b4f95326d6be662ac4caadd82469c81d25ab3da147bc00bc4178b2c600b87a7",
+      "tier": "support"
+    },
+    {
+      "file": "cloth.glb",
+      "key": "ENV-0033@1.2.0",
+      "sha256": "f77dc8d65c897bb566217a77d4ea8dc13bf544affd557591bd75ae15e8fb2c2e",
+      "tier": "support"
+    },
+    {
+      "file": "road.glb",
+      "key": "ENV-0034@1.2.0",
+      "sha256": "18893b28d29e8d6e374509b67b85bf750ac81c5f00b8f7f0b78c6a5885ab04a9",
+      "tier": "support"
+    },
+    {
+      "file": "home.glb",
+      "key": "ENV-0035@1.2.0",
+      "sha256": "9f11c899fe7b4a95413be53b85f3714a52004021ea6edc0c51a1315dcefeb4bc",
+      "tier": "support"
+    },
+    {
+      "file": "rest.glb",
+      "key": "ENV-0036@1.2.0",
+      "sha256": "23718a471365528cd04481c46f02ba7bfc2767fc6d3bd3bd3a0ffe40e735e88d",
+      "tier": "support"
+    },
+    {
+      "file": "registry.glb",
+      "key": "ENV-0037@1.2.0",
+      "sha256": "e3e3bdd46f64e048dffd2fed52901be74636955473cf7d1f3466e9cc6a400eee",
+      "tier": "support"
+    },
+    {
+      "file": "lamps.glb",
+      "key": "ENV-0038@1.2.0",
+      "sha256": "4cbda5b2ded9ca8cdfadb3ad748e74794113e3bde94cecaf8fa55080aa420ded",
+      "tier": "support"
+    },
+    {
+      "file": "tilework.glb",
+      "key": "ENV-0039@1.2.0",
+      "sha256": "c80422da2caba99bb3ed0fe400020e1f8983ee4c8669546d8ac6ac888d72ad70",
+      "tier": "core"
+    },
+    {
+      "file": "braziers.glb",
+      "key": "ENV-0040@1.2.0",
+      "sha256": "0d33e5019f50867ccab6c48c8a868979217d65dc62217076af2f1115f88eb385",
+      "tier": "support"
+    },
+    {
+      "file": "garden.glb",
+      "key": "ENV-0041@1.2.0",
+      "sha256": "ece5d8c5607cda1a4dc0792719d61221b767da1d2bc627dc11b83a868b051cd1",
+      "tier": "support"
+    },
+    {
+      "file": "corners.glb",
+      "key": "ENV-0042@1.2.0",
+      "sha256": "f584cdcb2a99f9cc743f6d6d6728b75c966ce938f5064244dfd3adf4db93a4db",
+      "tier": "support"
+    },
+    {
+      "file": "vine.glb",
+      "key": "ENV-0043@1.2.0",
+      "sha256": "c3f51458dbd6ca0e2441d020a5ba33738d5b99750746cc2d58939a6f434c3957",
+      "tier": "support"
+    },
+    {
+      "file": "fruiter.glb",
+      "key": "CHR-0006@1.3.0",
+      "sha256": "10809e5b8e6b49995e3aff9291f8df0a46435e6222563b271329e6738864aedc",
+      "tier": "core"
+    },
+    {
+      "file": "lodger.glb",
+      "key": "CHR-0007@1.3.0",
+      "sha256": "4aaca336b7a27ced41c36ec005fc30a56996ff02ed1d70044e36c3702f8bf637",
+      "tier": "support"
+    },
+    {
+      "file": "cook.glb",
+      "key": "CHR-0008@1.3.0",
+      "sha256": "750527b9c2702c9564d5933bf3d4a8505937eee3c413ac2f65d019ad66974e1d",
+      "tier": "support"
+    },
+    {
+      "file": "porter.glb",
+      "key": "CHR-0009@1.3.0",
+      "sha256": "db00e6ee8c0b0654b805e67a010ac27e1c5dbf6b49229d743118fca01054dcd9",
+      "tier": "support"
+    },
+    {
+      "file": "clothier.glb",
+      "key": "CHR-0010@1.3.0",
+      "sha256": "d0127356ef18f98fe913c32e8371b7c3a43633881df26516d18a1a4d865610ec",
+      "tier": "core"
+    },
+    {
+      "file": "groom.glb",
+      "key": "CHR-0011@1.3.0",
+      "sha256": "9ef8934ca2d414c09667fc217bfb964e299ce457a164978829b9693dd97d2d1d",
+      "tier": "support"
+    },
+    {
+      "file": "water.glb",
+      "key": "CHR-0012@1.3.0",
+      "sha256": "115ba0fc3e4248e17609ad8e1290ed7c590b410b3a8b6ef95f6db9a29c093762",
+      "tier": "support"
+    },
+    {
+      "file": "master.glb",
+      "key": "CHR-0013@1.3.0",
+      "sha256": "07641be7fd5a02bd2f505dfa39f3af63dea5f21a25d8e0037869f4ca6a56e320",
+      "tier": "core"
+    },
+    {
+      "file": "weaver.glb",
+      "key": "CHR-0014@1.3.0",
+      "sha256": "afb19c10ba1f6db44f4ebc27e1ce9ee3bc22697af5cb0b7c59b8d283434b6109",
+      "tier": "support"
+    },
+    {
+      "file": "guard.glb",
+      "key": "CHR-0015@1.3.0",
+      "sha256": "656f8ea44c75daa75d2de75bffd380ac524a2a3aae41329b8b50769488dba2a6",
+      "tier": "core"
+    },
+    {
+      "file": "scribe.glb",
+      "key": "CHR-0016@1.3.0",
+      "sha256": "3dc02061e552177c2efba7e6df1db753c6352e1dd74d5cb3730a98456ccac0e6",
+      "tier": "support"
+    },
+    {
+      "file": "merchant.glb",
+      "key": "CHR-0017@1.3.0",
+      "sha256": "aa786b366e32bab53d98c47a18e59e3dcda66098b1de0ea27aef0a409f82204e",
+      "tier": "support"
+    },
+    {
+      "file": "tiler.glb",
+      "key": "CHR-0018@1.3.0",
+      "sha256": "c300284be187c45423d98bb6631de32b6c7e5815741bc211accb98eb8d618001",
+      "tier": "support"
+    },
+    {
+      "file": "monk.glb",
+      "key": "CHR-0019@1.3.0",
+      "sha256": "cff1ed764c2de1770b8f9f61f42ab86027b4f8dd8d9a32dee1225467ad69a1f3",
+      "tier": "core"
+    },
+    {
+      "file": "errand.glb",
+      "key": "CHR-0020@1.3.0",
+      "sha256": "04d2146929bb4403cb1f4350b1f17bbea5e0172e594d34c1b2e42cf4da90a0b8",
+      "tier": "support"
+    },
+    {
+      "file": "camel.glb",
+      "key": "CHR-0021@1.3.0",
+      "sha256": "93fc286e41beee4744e0cce45b6ee5c9d7c515148a8cc857f5ac785739ecdf9a",
+      "tier": "core"
+    },
+    {
+      "file": "horse.glb",
+      "key": "CHR-0022@1.3.0",
+      "sha256": "eb96cfdeea4b0292adfe2b3528dc76ea8d9913f787c851dc42be5419f3f586f2",
+      "tier": "support"
+    },
+    {
+      "file": "sheep.glb",
+      "key": "CHR-0023@1.3.0",
+      "sha256": "b3e3930f8ae8b3a7a182285e35066b890842798c44d14141099005fc40eab9ed",
+      "tier": "support"
+    },
+    {
+      "file": "passage.wav",
+      "key": "SND-0024@1.3.0",
+      "sha256": "c5f1a35547cc722307a9c60ffc6d49d1bc0c83c2fc34e1e2200d1c791659b695",
+      "tier": "core"
+    },
+    {
+      "file": "stalls.wav",
+      "key": "SND-0025@1.3.0",
+      "sha256": "a986a5bea34605084a4f256e19059f778e384e474326deec0f6107763c8eefb1",
+      "tier": "core"
+    },
+    {
+      "file": "hooves.wav",
+      "key": "SND-0026@1.3.0",
+      "sha256": "27b3e29384fd035481e315f7039cef6474258a1a4edc6e9ea7533da9c1050725",
+      "tier": "support"
+    },
+    {
+      "file": "well.wav",
+      "key": "SND-0027@1.3.0",
+      "sha256": "931700822bd23b5a194ca0467f691c2cc212c0e830ffa82475efae5e18eb9d7e",
+      "tier": "support"
+    },
+    {
+      "file": "kettle.wav",
+      "key": "SND-0028@1.3.0",
+      "sha256": "04d425a82c1e664fa02fd807908e63ccb3c0e2d754587332cc4c9e31ca542ae7",
+      "tier": "support"
+    },
+    {
+      "file": "shuttle.wav",
+      "key": "SND-0029@1.3.0",
+      "sha256": "1a5908594f260457ad1aec6fcd6269a4015b70a28aab1ead14a27efc8b91a144",
+      "tier": "support"
+    },
+    {
+      "file": "vesper.wav",
+      "key": "SND-0030@1.3.0",
+      "sha256": "1f2736acc98a5b72624b6cc413ccbada216436992fecbda92445d93679183bdb",
+      "tier": "support"
+    },
+    {
+      "file": "swifts.wav",
+      "key": "SND-0031@1.3.0",
+      "sha256": "5c1c19a2a57f8bb62e9e6558b3e1eb79a8d9a979b788a82b13ec79767982d55c",
+      "tier": "support"
+    },
+    {
+      "file": "trace.wav",
+      "key": "SND-0032@1.3.0",
+      "sha256": "75e5f4986f7fdbfac28f6285510cb4527480a0f3b1feec6a28fe91d3954f7ebc",
+      "tier": "core"
+    },
+    {
+      "file": "earthen.wav",
+      "key": "SND-0033@1.3.0",
+      "sha256": "3c5e2e2b138d36020f406a68ed6ecdff1a2f45d1c41b8fa0e77bc382bc7927f5",
+      "tier": "support"
+    },
+    {
+      "file": "slab.wav",
+      "key": "SND-0034@1.3.0",
+      "sha256": "88b1d4020629bb6d233294d826b2623341a797e00910da36f4f6b10ec04933bd",
+      "tier": "support"
+    },
+    {
+      "file": "rush.wav",
+      "key": "SND-0035@1.3.0",
+      "sha256": "0eebfa11b49a721692d5d07aef8aea55eab0331597583f1316deaf35f79c62b8",
+      "tier": "support"
+    },
+    {
+      "file": "hinge.wav",
+      "key": "SND-0036@1.3.0",
+      "sha256": "9e01a1015d56552ed0c0bba98f922a4161417bff309b1381d4302d77a26a4d18",
+      "tier": "support"
+    }
+  ]
+}
