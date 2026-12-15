@@ -4,6 +4,7 @@
 
 ## 范围
 
+- [blender/](blender/) 中的 `.blend` 可编辑工程及其中的网格、材质、顶点色、骨骼、蒙皮权重等原创素材。可在学习本项目时本地编辑，其他使用范围见下文。
 - `game/inputs/` 和 `game/quarter/art/` 中的模型、贴图、动画数据、原创音乐与音效。
 - `game/seal.svg`、`docs/images/` 中的图像，以及项目原创美术、游戏台词和叙事文本。即使文字嵌入脚本，这一条也只适用于其创作内容。脚本逻辑和着色器代码仍按 MIT 许可提供。
 
@@ -19,4 +20,4 @@
 
 ## English summary
 
-The original source code and technical documentation are MIT-licensed. Original game art, models, textures, animation data, music, sounds, images, dialogue and narrative content are separately licensed for study and operation of this project and for non-commercial demonstrations of this project only. Cloning and forking this project for these purposes is permitted. Keep this notice and the credits with the project. Other uses of these assets, including commercial use, separate redistribution or reuse in a different project, require separate permission. Third-party rights and licenses remain unchanged.
+The original source code and technical documentation are MIT-licensed. Original Blender project files (.blend), meshes, rigs, skin weights, game art, models, textures, animation data, music, sounds, images, dialogue and narrative content are separately licensed for study and operation of this project and for non-commercial demonstrations of this project only. Cloning and forking this project for these purposes is permitted. Keep this notice and the credits with the project. Other uses of these assets, including commercial use, separate redistribution or reuse in a different project, require separate permission. Third-party rights and licenses remain unchanged.

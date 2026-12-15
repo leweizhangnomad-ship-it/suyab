@@ -1,10 +1,10 @@
 # 制作与参考
 
-**碎叶城 · 两城之间 / Suyab** 是 3D Lab 的个人游戏项目。项目方向、美术取舍、体验和验收由创作者把关，Astra 6.3 参与方案讨论、脚本编写与测试。仓库展示的是 Godot 运行工程和测试数据。
+**碎叶城 · 两城之间 / Suyab** 是 3D Lab 的个人游戏项目。项目方向、美术取舍、体验和验收由创作者把关，Astra 6.3 参与方案讨论、脚本编写与测试。仓库包含 Godot 运行工程、[Blender 可编辑模型](blender/)和测试数据。
 
 ## 美术与配乐
 
-角色、服饰、建筑、场景陈设、图形纹样和游戏动作均为本项目设计。原制作流程使用 Python 生成几何体及纹样，Blender 5.3.1 检查尺寸、网格、关节和蒙皮，Godot 4.8 完成实时表现。README 内图片均为游戏实机画面。
+角色、服饰、建筑、场景陈设、图形纹样和游戏动作均为本项目设计。原制作流程使用 Python 生成几何体及纹样，Blender 5.3.1 检查尺寸、网格、关节和蒙皮，Godot 4.8 完成实时表现。部分模型用 Blender 脚本创建，街区模型则先程序化生成 GLB，再导入 Blender 保存可编辑工程。README 内图片均为游戏实机画面。
 
 《暮过双城》与《十二门风起》的作曲、编配、合成及混音由 3D Lab · 碎叶城完成。二者都是当代创作。器乐单音来自 [Versilian Studios · VSCO 2 Community Edition](https://versilian-studios.com/vsco-community/)，录音由 Sam Gossner、Simon Dalzell 完成，Elan Hickler / Soundemote 参与整理。参见[上游说明](https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/README.md)和 [CC0 1.0 声明](https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE)。本项目随附的是渲染完成的游戏音轨。街声、动物、炉火、风铃、脚步等音效由程序合成。
 

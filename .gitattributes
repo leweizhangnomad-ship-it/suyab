@@ -1,5 +1,6 @@
 * text=auto eol=lf
 *.glb binary -filter
+*.blend binary -filter
 *.png binary -filter
 *.wav binary -filter
 *.jpg binary -filter
